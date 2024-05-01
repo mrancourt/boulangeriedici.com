@@ -8,10 +8,16 @@ To deploy a temporary staging build
  firebase hosting:channel:deploy staging --expires 1d
 ```
 
+To deploy to prod
+```bash
+ firebase deploy
+```
+
 To deploy functions
 ```bash
  firebase deploy --only functions
 ```
+
 To set functions configs
 ```bash
 firebase functions:config:set gmail.email="email@domain.com" gmail.password="password"
