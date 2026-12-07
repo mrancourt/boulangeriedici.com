@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "name": "Pain blanc Traditionnel",
+    "description": "Un pain léger et tendre, le rendent polyvalent pour toutes occasions. Fabriqué à partir de farine blanche de qualité supérieure.",
+    "weight": 600,
+    "image": "/images/products/blanc-traditionnel.jpg",
+    "images": [
+      "/images/products/blanc-traditionnel.jpg",
+      "/images/products/blanc-traditionnel-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-blanc-traditionnel.svg",
+    "ingredients": "Farine blanche non blanchie, eau, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-a-la-levure",
+    "favorite": true
+  },
+  {
+    "id": 2,
+    "name": "Pain brun traditionnel",
+    "description": "Ce pain offre une croûte croustillante et une mie délicate. Il est idéal pour accompagner les soupes et les ragoûts.",
+    "weight": 675,
+    "image": "/images/products/brun-traditionnel.jpg",
+    "images": [
+      "/images/products/brun-traditionnel.jpg",
+      "/images/products/brun-traditionnel-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-ble-traditionnel.svg",
+    "ingredients": "Eau, farine de blé entier, farine blanche non blanchie, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-a-la-levure",
+    "favorite": true
+  },
+  {
+    "id": 3,
+    "name": "Pain raisins canneberges",
+    "description": "La douceur des raisins combinée à la saveur acidulée des canneberges pour une expérience gustative délicieuse.",
+    "weight": 530,
+    "image": "/images/products/raisins-canneberge.jpg",
+    "images": [
+      "/images/products/raisins-canneberge.jpg",
+      "/images/products/raisins-canneberge-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/raisin-canneberges.svg",
+    "ingredients": "Farine blanche, eau, raisins Sultana, canneberges, sel, levure",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-a-la-levure",
+    "favorite": true
+  },
+  {
+    "id": 4,
+    "name": "Pain 7 grains",
+    "description": "Un mélange harmonieux de sept grains, offrant une texture et un goût riches et satisfaisants.",
+    "weight": 725,
+    "image": "/images/products/7-grains.jpg",
+    "images": [
+      "/images/products/7-grains.jpg",
+      "/images/products/7-grains-tranche-2.jpg",
+      "/images/products/7-grains-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-7-grains.svg",
+    "ingredients": "Eau, farine de blé tamisée farine blanche non blanchie, levain, graines de lin, farine ou semoule de maïs, graines de tournesol, graines de sésame, millet, graines de pavot, flocons de seigle, flocons d’avoine, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain",
+    "favorite": true
+  },
+  {
+    "id": 8,
+    "name": "Pain d'épeautre",
+    "description": "Un pain riche et savoureux à base de farine d'épeautre. Un choix idéal pour ceux qui cherchent une alternative au blé.",
+    "weight": 620,
+    "image": "/images/products/epeautre.jpg",
+    "images": [
+      "/images/products/epeautre.jpg",
+      "/images/products/epeautre-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-d-epeautre.svg",
+    "ingredients": "Farine d’épeautre, eau, levain, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain"
+  },
+  {
+    "id": 9,
+    "name": "Pain de sarrasin vert",
+    "description": "Un pain unique conçu à partir de sarrasin vert riche en saveurs.",
+    "weight": 500,
+    "image": "/images/products/sarrasin-vert.jpg",
+    "images": [
+      "/images/products/sarrasin-vert.jpg",
+      "/images/products/sarrasin-vert-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-de-sarrasin-vert.svg",
+    "ingredients": "Farine blanche non blanchie, eau, levain, farine de sarrasin vert, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain"
+  },
+  {
+    "id": 10,
+    "name": "Matinal",
+    "description": "Le compagnon parfait pour bien commencer la journée. Parfait pour le déjeuner ou pour accompagner votre café.",
+    "weight": 615,
+    "image": "/images/products/matinal.jpg",
+    "images": [
+      "/images/products/matinal.jpg",
+      "/images/products/matinal-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/matinal.svg",
+    "ingredients": "Farine blanche non blanchie, eau, levain, blé concassé, semoule de maïs, flocons d'avoine, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain"
+  },
+  {
+    "id": 11,
+    "name": "Miche blanche",
+    "subtitle": "Cuisson sur sole",
+    "description": "Un grand classique, la miche blanche est polyvalente et toujours appréciée à la table.",
+    "weight": 700,
+    "image": "/images/products/miche-blanche.jpg",
+    "images": [
+      "/images/products/miche-blanche.jpg",
+      "/images/products/miche-blanche-tranchee-2.jpg",
+      "/images/products/miche-blanche-2-copy.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/miche-blanche.svg",
+    "ingredients": "Farine blanche non blanchie, eau, levain, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain",
+    "favorite": true
+  },
+  {
+    "id": 14,
+    "name": "Baguette blanche",
+    "subtitle": "Cuisson sur sole",
+    "description": "La baguette blanche, un classique intemporel, toujours prête à sublimer vos repas et vos moments de partage.",
+    "weight": 210,
+    "image": "/images/products/baguette-blanche.jpg",
+    "images": [
+      "/images/products/baguette-blanche.jpg",
+      "/images/products/baguette-blanche-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/baguette-blanche.svg",
+    "ingredients": "Farine blanche non blanchie, eau, levain, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "baguettes"
+  },
+  {
+    "id": 15,
+    "name": "Petit pain à soupe",
+    "description": "Le choix idéal pour accompagner vos soupes et ragoûts, absorbant et savoureux.",
+    "weight": 30,
+    "image": "/images/products/petit-pain-à-soupe.jpg",
+    "images": [
+      "/images/products/petit-pain-à-soupe.jpg",
+      "/images/products/petit-pain-à-soupe.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-a-soupe.svg",
+    "ingredients": "Farine blanche non blanchie, eau, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "petits-pains",
+    "favorite": true
+  },
+  {
+    "id": 16,
+    "name": "Pain Hamburger",
+    "description": "Des pains à hamburger savoureux, idéals pour accompagner vos burgers faits maison.",
+    "weight": 80,
+    "image": "/images/products/hamburger.jpg",
+    "images": [
+      "/images/products/hamburger.jpg",
+      "/images/products/hamburger-paquet-de-6.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/hamburger.svg",
+    "ingredients": "Farine blanche non blanchie, eau, huile de tournesol, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "petits-pains"
+  },
+  {
+    "id": 17,
+    "name": "Pain sous-marin",
+    "description": "Enveloppant délicatement vos ingrédients préférés, ce pain offre une base parfaite pour un sous-marin succulent.",
+    "weight": 110,
+    "image": "/images/products/sous-marin.jpg",
+    "images": [
+      "/images/products/sous-marin.jpg",
+      "/images/products/sous-marin-paquet-de-6-2.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/sous-marin.svg",
+    "ingredients": "Farine blanche non blanchie, eau, huile de tournesol, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "petits-pains"
+  },
+  {
+    "id": 18,
+    "name": "Pain du randonneur",
+    "description": "Un pain au levain nourrissant, garni de canneberges, de graines de citrouille, de lin et de tournesol. Il accompagne autant la randonnée que la table.",
+    "weight": 720,
+    "image": "/images/products/pain-du-randonneur.jpg",
+    "images": [
+      "/images/products/pain-du-randonneur.jpg",
+      "/images/products/pain-du-randonneur-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-du-randonneur.png",
+    "ingredients": "Eau, farine blanche biologique, farine de blé entier, canneberges, levain, graine de citrouille, lin broyé, tournesol, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain"
+  }
+]

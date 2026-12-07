@@ -1,0 +1,102 @@
+{
+  "Points de vente": {
+    "Saint-Côme-Linière": [
+      {
+        "name": "Marché St-Côme",
+        "address": "1143 route du Président-Kennedy"
+      },
+      {
+        "name": "Verger L'argousière",
+        "address": "1347 route Fortin"
+      }
+    ],
+    "Saint-Georges": [
+      {
+        "name": "Dépanneur L'Essentiel",
+        "address": "12755 36e Avenue"
+      },
+      {
+        "name": "IGA extra St-Georges",
+        "address": "8980 Boulevard Lacroix"
+      },
+      {
+        "name": "IGA Rodrigue et Filles",
+        "address": "1950 Boulevard Dionne"
+      },
+      {
+        "name": "IGA families Rodrigue et Groleau",
+        "address": "911 150e Rue"
+      },
+      {
+        "name": "La pépite d’Or",
+        "address": "17520 boulevard Lacroix"
+      },
+      {
+        "name": "Le Jardin des Sages",
+        "address": "10435 1e Avenue"
+      },
+      {
+        "name": "Le Grand Marché",
+        "address": "12120 1e Avenue"
+      },
+      {
+        "name": "Métro Laval Veilleux",
+        "address": "17850 Boulevard Lacroix"
+      }
+    ],
+    "Saint-Prosper": [
+      {
+        "name": "L'Inter-Marché",
+        "address": "2650 25e Avenue"
+      }
+    ],
+    "Beauceville": [
+      {
+        "name": "IGA Beauceville",
+        "address": "630D Boulevard Renault D"
+      }
+    ],
+    "Lac-Etchemin": [
+      {
+        "name": "Métro Lac-Etchemin",
+        "address": "1575 Route 277"
+      }
+    ],
+    "Notre-Dame-des-Pins": [
+      {
+        "name": "Marché Gourmand Un des 2",
+        "address": "111 30e Rue suite 101"
+      }
+    ],
+    "Saint-Benoît-Labre": [
+      {
+        "name": "Marché Saint-Benoît",
+        "address": "130 Rue Principale"
+      }
+    ],
+    "Saint-Robert-Bellarmin": [
+      {
+        "name": "Vert le détour local",
+        "address": "15 Rue Lachance"
+      }
+    ],
+    "Saint-Zacharie": [
+      {
+        "name": "Cado-Gaz inc.",
+        "address": "713 15e Rue"
+      }
+    ]
+  },
+  "Restaurants": {
+    "Saint-Georges": [
+      {
+        "name": "Restaurant 1668",
+        "address": "18235 Boulevard Lacroix"
+      },
+      {
+        "name": "VG Café",
+        "address": "11780 1e Avenue"
+      }
+    ]
+  }
+}
