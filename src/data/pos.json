@@ -40,14 +40,6 @@
         "address": "12120 1e Avenue"
       },
       {
-        "name": "Les Roy de la Pomme",
-        "address": "1020 Av. de Saint-Jean-de-la-Lande"
-      },
-      {
-        "name": "Naturo Santé",
-        "address": "8750 Boulevard Lacroix"
-      },
-      {
         "name": "Métro Laval Veilleux",
         "address": "17850 Boulevard Lacroix"
       }
@@ -72,10 +64,6 @@
     ],
     "Notre-Dame-des-Pins": [
       {
-        "name": "La Miellerie de Sophie",
-        "address": "1915 Route du Président Kennedy"
-      },
-      {
         "name": "Marché Gourmand Un des 2",
         "address": "111 30e Rue suite 101"
       }
@@ -86,22 +74,10 @@
         "address": "130 Rue Principale"
       }
     ],
-    "Saint-Joseph": [
-      {
-        "name": "IGA Saint-Joseph",
-        "address": "1021 Avenue du Palais #101"
-      }
-    ],
     "Saint-Robert-Bellarmin": [
       {
         "name": "Vert le détour local",
         "address": "15 Rue Lachance"
-      }
-    ],
-    "Saint-Victor": [
-      {
-        "name": "Les Marchés Tradition",
-        "address": "137 Rue Commerciale"
       }
     ],
     "Saint-Zacharie": [

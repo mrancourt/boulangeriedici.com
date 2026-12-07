@@ -81,66 +81,6 @@
     "favorite": true
   },
   {
-    "id": 5,
-    "name": "Pain aux raisins",
-    "description": "Débordant de raisins naturellement sucrés, ce pain est parfait pour le déjeuner ou pour une petite gâterie sucrée.",
-    "weight": 600,
-    "image": "/images/products/raisins.jpg",
-    "images": [
-      "/images/products/raisins.jpg",
-      "/images/products/raisins-tranche.jpg"
-    ],
-    "nutritionFacts": "/images/nutrition-facts/pain-aux-raisins.svg",
-    "ingredients": "Farine tamisée, eau, raisins Sultana, levain, sel, levure, miel.",
-    "additionalInfo": [
-      "Aucun gras ni sucre ajouté.",
-      "Peut contenir des traces de noix ou de sésame.",
-      "Sans agent de conservation."
-    ],
-    "category": "pains-au-levain"
-  },
-  {
-    "id": 6,
-    "name": "Pain blé tamisé",
-    "description": "Un pain rustique conçu à partir de farine de blé tamisée. C'est le choix parfait pour les sandwichs et les toasts.",
-    "weight": 0,
-    "image": "/images/products/ble-tamise.jpg",
-    "images": [
-      "/images/products/ble-tamise.jpg",
-      "/images/products/ble-tamise-tranche.jpg"
-    ],
-    "nutritionFacts": "/images/nutrition-facts/ble-tamisee.svg",
-    "ingredients": "Farine de blé tamisée, eau, levain, sel, levure.",
-    "additionalInfo": [
-      "Aucun gras ni sucre ajouté.",
-      "Peut contenir des traces de noix ou de sésame.",
-      "Sans agent de conservation."
-    ],
-    "category": "pains-au-levain"
-  },
-  {
-    "id": 7,
-    "name": "Pain de Kamut®",
-    "description": "Un pain nutritif et savoureux à base de Kamut et d’épeautre, des variétés de blés anciens. Une option délicieuse et saine.",
-    "weight": 500,
-    "image": "/images/products/kamut.jpg",
-    "imageSecondary": "/images/products/kamut.jpg",
-    "images": [
-      "/images/products/kamut.jpg",
-      "/images/products/kamut-tranche.jpg",
-      "/images/products/kamut-tranche-2.jpg"
-    ],
-    "nutritionFacts": "/images/nutrition-facts/kamut.svg",
-    "ingredients": "Eau, farine de Kamut®, farine d’épeautre, levain, sel, levure.",
-    "additionalInfo": [
-      "Aucun gras ni sucre ajouté.",
-      "Peut contenir des traces de noix ou de sésame.",
-      "Sans agent de conservation."
-    ],
-    "category": "pains-au-levain",
-    "favorite": true
-  },
-  {
     "id": 8,
     "name": "Pain d'épeautre",
     "description": "Un pain riche et savoureux à base de farine d'épeautre. Un choix idéal pour ceux qui cherchent une alternative au blé.",
@@ -220,46 +160,6 @@
     "favorite": true
   },
   {
-    "id": 12,
-    "name": "Miche noix de Grenoble",
-    "subtitle": "Cuisson sur sole",
-    "description": "Un pain qui reflète la richesse des saveurs, où chaque noix de Grenoble croquantes ajoute une touche délicieusement audacieuse.",
-    "weight": 620,
-    "image": "/images/products/miche-noix-de-grenoble.jpg",
-    "images": [
-      "/images/products/miche-noix-de-grenoble.jpg",
-      "/images/products/miche-noix-de-grenoble-tranchee.jpg"
-    ],
-    "nutritionFacts": "/images/nutrition-facts/miche-noix-de-grenoble.svg",
-    "ingredients": "Farine blanche non blanchie, eau, levain, noix de Grenoble, sel, levure.",
-    "additionalInfo": [
-      "Aucun gras ni sucre ajouté.",
-      "Peut contenir des traces de sésame.",
-      "Sans agent de conservation."
-    ],
-    "category": "pains-au-levain"
-  },
-  {
-    "id": 13,
-    "name": "Baguette noix de Grenoble",
-    "description": "Une baguette traditionnelle agrémentée de noix de Grenoble pour une touche de croquant et de saveur.",
-    "weight": 210,
-    "image": "/images/products/baguette-noix-de-grenoble.jpg",
-    "images": [
-      "/images/products/baguette-noix-de-grenoble.jpg",
-      "/images/products/baguette-noix-grenoble-tranche-2.jpg",
-      "/images/products/baguette-noix-grenoble-tranche.jpg"
-    ],
-    "nutritionFacts": "/images/nutrition-facts/baguette-noix-grenoble.svg",
-    "ingredients": "Farine blanche non blanchie, eau, levain, noix de Grenoble, sel, levure.",
-    "additionalInfo": [
-      "Aucun gras ni sucre ajouté.",
-      "Peut contenir des traces de sésame.",
-      "Sans agent de conservation."
-    ],
-    "category": "baguettes"
-  },
-  {
     "id": 14,
     "name": "Baguette blanche",
     "subtitle": "Cuisson sur sole",
@@ -336,5 +236,24 @@
       "Sans agent de conservation."
     ],
     "category": "petits-pains"
+  },
+  {
+    "id": 18,
+    "name": "Pain du randonneur",
+    "description": "Un pain au levain nourrissant, garni de canneberges, de graines de citrouille, de lin et de tournesol. Il accompagne autant la randonnée que la table.",
+    "weight": 720,
+    "image": "/images/products/pain-du-randonneur.jpg",
+    "images": [
+      "/images/products/pain-du-randonneur.jpg",
+      "/images/products/pain-du-randonneur-tranche.jpg"
+    ],
+    "nutritionFacts": "/images/nutrition-facts/pain-du-randonneur.png",
+    "ingredients": "Eau, farine blanche biologique, farine de blé entier, canneberges, levain, graine de citrouille, lin broyé, tournesol, sel, levure.",
+    "additionalInfo": [
+      "Aucun gras ni sucre ajouté.",
+      "Peut contenir des traces de noix ou de sésame.",
+      "Sans agent de conservation."
+    ],
+    "category": "pains-au-levain"
   }
 ]
